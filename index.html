@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Iron Pulse Fitness | Push Your Limits</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;700&family=Inter:wght@300;400;700&display=swap" rel="stylesheet">
+    <style>
+        body { font-family: 'Inter', sans-serif; }
+        h1, h2, h3, .nav-link { font-family: 'Oswald', sans-serif; }
+        .bg-iron { background-color: #0A0A0A; }
+        .text-pulse { color: #E11D48; }
+        .bg-pulse { background-color: #E11D48; }
+    </style>
+</head>
+<body class="bg-iron text-white scroll-smooth">
+
+    <nav class="fixed w-full z-50 bg-black/90 border-b border-white/10 px-6 py-4 flex justify-between items-center">
+        <div class="flex items-center gap-2">
+            <span class="text-2xl font-bold tracking-tighter uppercase">IRON<span class="text-pulse">PULSE</span></span>
+        </div>
+        <div class="hidden md:flex gap-8 text-sm font-medium uppercase tracking-widest">
+            <a href="#home" class="hover:text-pulse transition">Home</a>
+            <a href="#about" class="hover:text-pulse transition">About</a>
+            <a href="#services" class="hover:text-pulse transition">Services</a>
+            <a href="#membership" class="hover:text-pulse transition">Membership</a>
+            <a href="#booking" class="bg-pulse px-4 py-2 rounded-sm text-white">Book Now</a>
+        </div>
+    </nav>
+
+    <section id="home" class="relative h-screen flex items-center justify-center bg-gray-900">
+        <div class="absolute inset-0 opacity-40 bg-[url('https://images.unsplash.com/photo-1534438327276-14e5300c3a48?auto=format&fit=crop&q=80')] bg-cover bg-center"></div>
+        <div class="relative z-10 text-center px-4">
+            <h1 class="text-7xl md:text-9xl font-bold uppercase italic leading-tight">NO <span class="text-pulse">EXCUSES</span></h1>
+            <p class="mt-4 text-xl text-gray-300 max-w-xl mx-auto">Premium equipment, expert coaching, and a community that breeds excellence.</p>
+            <div class="mt-8 flex flex-wrap justify-center gap-4">
+                <a href="#membership" class="bg-pulse px-8 py-4 font-bold uppercase tracking-widest hover:scale-105 transition">Join the Tribe</a>
+                <a href="#booking" class="border border-white px-8 py-4 font-bold uppercase tracking-widest hover:bg-white hover:text-black transition">Book a Session</a>
+            </div>
+        </div>
+    </section>
+
+    <section id="services" class="py-20 px-6 max-w-7xl mx-auto">
+        <h2 class="text-4xl font-bold uppercase mb-12 text-center">Our <span class="text-pulse">Services</span></h2>
+        <div class="grid md:grid-cols-3 gap-8">
+            <div class="bg-zinc-900 p-8 border-b-4 border-pulse hover:bg-zinc-800 transition">
+                <h3 class="text-2xl font-bold mb-4">Personal Training</h3>
+                <p class="text-gray-400">1-on-1 sessions tailored to your specific body goals and metabolic needs.</p>
+            </div>
+            <div class="bg-zinc-900 p-8 border-b-4 border-pulse hover:bg-zinc-800 transition">
+                <h3 class="text-2xl font-bold mb-4">Group HIIT</h3>
+                <p class="text-gray-400">High-intensity interval training designed to burn fat and build endurance.</p>
+            </div>
+            <div class="bg-zinc-900 p-8 border-b-4 border-pulse hover:bg-zinc-800 transition">
+                <h3 class="text-2xl font-bold mb-4">Nutrition Plans</h3>
+                <p class="text-gray-400">Customized macro-tracking and meal prep guides from certified dietitians.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="booking" class="py-20 bg-zinc-900 px-6">
+        <div class="max-w-4xl mx-auto bg-black p-8 rounded-lg shadow-2xl border border-white/5">
+            <h2 class="text-3xl font-bold uppercase mb-8 text-center">Schedule a <span class="text-pulse">Session</span></h2>
+            <form class="grid md:grid-cols-2 gap-6">
+                <div>
+                    <label class="block text-xs uppercase tracking-widest text-gray-500 mb-2">Select Service</label>
+                    <select class="w-full bg-zinc-900 border border-zinc-700 p-3 rounded focus:outline-none focus:border-pulse">
+                        <option>Strength Training</option>
+                        <option>Yoga Flow</option>
+                        <option>Boxing Blitz</option>
+                    </select>
+                </div>
+                <div>
+                    <label class="block text-xs uppercase tracking-widest text-gray-500 mb-2">Select Trainer</label>
+                    <select class="w-full bg-zinc-900 border border-zinc-700 p-3 rounded focus:outline-none focus:border-pulse">
+                        <option>Alex "The Tank" Rivera</option>
+                        <option>Sarah "Zen" Chen</option>
+                        <option>Marcus "Engine" Miller</option>
+                    </select>
+                </div>
+                <div>
+                    <label class="block text-xs uppercase tracking-widest text-gray-500 mb-2">Date</label>
+                    <input type="date" class="w-full bg-zinc-900 border border-zinc-700 p-3 rounded focus:outline-none focus:border-pulse">
+                </div>
+                <div>
+                    <label class="block text-xs uppercase tracking-widest text-gray-500 mb-2">Time Slot</label>
+                    <select class="w-full bg-zinc-900 border border-zinc-700 p-3 rounded focus:outline-none focus:border-pulse">
+                        <option>08:00 AM - 09:00 AM</option>
+                        <option>10:00 AM - 11:00 AM</option>
+                        <option>05:00 PM - 06:00 PM</option>
+                    </select>
+                </div>
+                <button class="md:col-span-2 bg-pulse py-4 font-bold uppercase tracking-widest hover:brightness-110 transition">Confirm Booking</button>
+            </form>
+        </div>
+    </section>
+
+    <section id="membership" class="py-20 px-6 max-w-7xl mx-auto">
+        <h2 class="text-4xl font-bold uppercase mb-12 text-center">Membership <span class="text-pulse">Plans</span></h2>
+        <div class="grid md:grid-cols-3 gap-8">
+            <div class="border border-zinc-800 p-10 text-center hover:border-pulse transition">
+                <span class="text-gray-500 uppercase text-sm tracking-widest">Basic</span>
+                <div class="text-5xl font-bold my-4">$29<span class="text-lg text-gray-500">/mo</span></div>
+                <ul class="text-gray-400 space-y-4 mb-8">
+                    <li>Gym Access (5am-10pm)</li>
+                    <li>Locker Room Access</li>
+                    <li>Free WiFi</li>
+                </ul>
+                <button class="w-full border border-white py-2 hover:bg-white hover:text-black transition uppercase font-bold">Select</button>
+            </div>
+            <div class="border-2 border-pulse p-10 text-center relative bg-zinc-900 scale-105">
+                <span class="absolute top-0 left-1/2 -translate-x-1/2 -translate-y-1/2 bg-pulse px-4 py-1 text-xs font-bold uppercase">Most Popular</span>
+                <span class="text-gray-500 uppercase text-sm tracking-widest">Elite</span>
+                <div class="text-5xl font-bold my-4">$59<span class="text-lg text-gray-500">/mo</span></div>
+                <ul class="text-gray-400 space-y-4 mb-8">
+                    <li>24/7 Access</li>
+                    <li>All Group Classes</li>
+                    <li>1 PT Session / mo</li>
+                </ul>
+                <button class="w-full bg-pulse py-2 hover:brightness-110 transition uppercase font-bold text-white">Select</button>
+            </div>
+            <div class="border border-zinc-800 p-10 text-center hover:border-pulse transition">
+                <span class="text-gray-500 uppercase text-sm tracking-widest">Pro</span>
+                <div class="text-5xl font-bold my-4">$99<span class="text-lg text-gray-500">/mo</span></div>
+                <ul class="text-gray-400 space-y-4 mb-8">
+                    <li>24/7 VIP Access</li>
+                    <li>Personalized Diet Plan</li>
+                    <li>Unlimited PT Sessions</li>
+                </ul>
+                <button class="w-full border border-white py-2 hover:bg-white hover:text-black transition uppercase font-bold">Select</button>
+            </div>
+        </div>
+    </section>
+
+    <footer class="bg-black py-12 px-6 border-t border-white/10">
+        <div class="max-w-7xl mx-auto grid md:grid-cols-3 gap-12">
+            <div>
+
